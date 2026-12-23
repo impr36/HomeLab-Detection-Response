@@ -1,2 +1,0 @@
-# HomeLab-Detection-Response
-

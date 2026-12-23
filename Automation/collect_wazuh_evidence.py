@@ -1,0 +1,1 @@
+# Python script querying Wazuh REST API to extract alert payloads[cite: 1]
